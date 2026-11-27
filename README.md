@@ -19,6 +19,8 @@
 * `src/semester1/practice08` — Практична робота №8
 * `src/semester1/practice09` — Практична робота №9
 * `src/semester1/practice10` — Практична робота №10
+* `src/semester1/practice11` — Практична робота №11
+* `src/semester1/practice12` — Практична робота №12
 ---
 
 > *Репозиторій оновлюється в міру виконання нових завдань.*
